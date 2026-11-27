@@ -14,6 +14,8 @@ Ein gutes Beispiel für solche Routinearbeit: Der Warn- und Informationsdienst (
 
 Man gibt die ID einer WID-Meldung ein und bekommt einen fertigen Ticket-Text, den man in sein Ticketsystem kopieren kann. Grundlage ist die maschinenlesbare Fassung der Meldung im CSAF-2.0-Format, die das BSI öffentlich (TLP:WHITE) bereitstellt.
 
+![WID Ticket Generator: Einschätzung „ERHÖHT – Exploit-Code öffentlich“, Übersicht mit KEV, EPSS und CVEs sowie der fertige Ticket-Text für eine Linux-Kernel-Sammelmeldung](/assets/img/wid_ticket_generator.webp)
+
 Allein mit der BSI-Meldung weiß man aber noch nicht, wie dringend das Problem ist. Deshalb ergänzt das Tool die Meldung um drei weitere öffentliche Quellen:
 
 - **CISA KEV**: Steht die CVE im Katalog der bekannt ausgenutzten Schwachstellen?
