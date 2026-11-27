@@ -12,7 +12,7 @@ Ein gutes Beispiel für solche Routinearbeit: Der Warn- und Informationsdienst (
 
 ## Was das Tool macht
 
-Man gibt die ID einer WID-Meldung ein und bekommt einen fertigen Ticket-Text zum Kopieren, z. B. für Matrix42 oder ein anderes Ticketsystem. Grundlage ist die maschinenlesbare Fassung der Meldung im CSAF-2.0-Format, die das BSI öffentlich (TLP:WHITE) bereitstellt.
+Man gibt die ID einer WID-Meldung ein und bekommt einen fertigen Ticket-Text, den man in sein Ticketsystem kopieren kann. Grundlage ist die maschinenlesbare Fassung der Meldung im CSAF-2.0-Format, die das BSI öffentlich (TLP:WHITE) bereitstellt.
 
 Allein mit der BSI-Meldung weiß man aber noch nicht, wie dringend das Problem ist. Deshalb ergänzt das Tool die Meldung um drei weitere öffentliche Quellen:
 
