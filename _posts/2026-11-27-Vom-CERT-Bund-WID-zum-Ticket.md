@@ -6,7 +6,9 @@ tags: [vulnerability management, cert-bund, open source]
 toc: true
 ---
 
-Der Warn- und Informationsdienst (WID) des CERT-Bund veröffentlicht laufend Sicherheitsmeldungen zu Schwachstellen in gängiger Software. Wer im Schwachstellenmanagement arbeitet, kennt den nächsten Schritt: Meldung lesen, CVEs heraussuchen, prüfen, ob die Lücke schon ausgenutzt wird, und daraus ein Ticket schreiben. Das ist jedes Mal fast dieselbe Arbeit. Deshalb habe ich dafür ein kleines Werkzeug gebaut: den [WID Ticket Generator](https://github.com/HackLikeDemons/cert-bund-wid-ticket).
+Mit KI werden Schwachstellen schneller gefunden als je zuvor. Angreifer profitieren davon genauso wie Forschende, und die Zeit zwischen Veröffentlichung und Ausnutzung wird kürzer. Verteidiger müssen deshalb ebenfalls schneller reagieren. Das gelingt nicht mit mehr Überstunden, sondern mit effizienteren Prozessen. Wer Zeit mit Routinearbeit verbringt, hat weniger Zeit für die eigentliche Entscheidung: Wie kritisch ist das für uns, und was tun wir jetzt?
+
+Ein gutes Beispiel für solche Routinearbeit: Der Warn- und Informationsdienst (WID) des CERT-Bund veröffentlicht laufend Sicherheitsmeldungen zu Schwachstellen in gängiger Software. Wer im Schwachstellenmanagement arbeitet, kennt den nächsten Schritt: Meldung lesen, CVEs heraussuchen, prüfen, ob die Lücke schon ausgenutzt wird, und daraus ein Ticket schreiben. Das ist jedes Mal fast dieselbe Arbeit. Deshalb habe ich dafür ein kleines Werkzeug gebaut: den [WID Ticket Generator](https://github.com/HackLikeDemons/cert-bund-wid-ticket).
 
 ## Was das Tool macht
 
@@ -45,6 +47,6 @@ Eine eigene Anmeldung gibt es bewusst nicht. Das Tool ist für das interne Netz 
 
 ## Fazit
 
-Das Projekt ist klein, spart aber bei jeder Meldung ein paar Minuten Recherche. Vor allem sehen die Tickets dadurch immer gleich aus, und die Frage „Wird das schon ausgenutzt?“ ist von Anfang an beantwortet. Der Code steht unter [github.com/HackLikeDemons/cert-bund-wid-ticket](https://github.com/HackLikeDemons/cert-bund-wid-ticket). Feedback und Pull Requests sind willkommen.
+Das Projekt ist klein, spart aber bei jeder Meldung ein paar Minuten Recherche. Vor allem sehen die Tickets dadurch immer gleich aus, und die Frage „Wird das schon ausgenutzt?“ ist von Anfang an beantwortet. Wenn Schwachstellen im KI-Tempo gefunden werden, zählt genau diese Zeit. Der Code steht unter [github.com/HackLikeDemons/cert-bund-wid-ticket](https://github.com/HackLikeDemons/cert-bund-wid-ticket). Feedback und Pull Requests sind willkommen.
 
 *Hinweis: Das Projekt ist kein offizielles Werkzeug des BSI oder des CERT-Bund.*
