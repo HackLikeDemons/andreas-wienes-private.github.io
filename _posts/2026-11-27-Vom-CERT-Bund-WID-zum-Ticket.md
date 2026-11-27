@@ -1,6 +1,6 @@
 ---
 title: "Vom CERT-Bund-WID zum Ticket: Schwachstellenmeldungen automatisch aufbereiten"
-date: 2026-11-27 19:00:00 +0100
+date: 2026-11-27 13:00:00 +0100
 categories: [Security]
 tags: [vulnerability management, cert-bund, open source]
 toc: true
